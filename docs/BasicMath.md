@@ -7,6 +7,7 @@ The `BasicMath` module provides basic arithmetic operations.
 - [subtract()](#subtractnumbers)
 - [divide()](#dividenumbers)
 - [multiply()](#multiplynumbers)
+- [power()](#powerbase-exponent)
 
 ## Methods
 
@@ -73,4 +74,21 @@ const { BasicMath } = require ('advanced-math-kit');
 
 const product = BasicMath.multiply(2, 3, 4);
 console.log(product); // Output: 24
+```
+
+### `power(base, exponent)`
+
+Raises a finite numeric base to a finite numeric exponent. Both arguments are required.
+Negative bases require integer exponents. A negative exponent takes the reciprocal,
+so a zero base with a negative exponent throws a `RangeError`.
+
+As with JavaScript's `**` operator, a zero exponent returns `1`, including for `0 ** 0`.
+Overflow returns signed infinity and logs a warning.
+
+```javascript
+const { BasicMath } = require('advanced-math-kit');
+
+BasicMath.power(-2, 3); // -8
+BasicMath.power(2, -3); // 0.125
+BasicMath.power(9, 0.5); // 3
 ```

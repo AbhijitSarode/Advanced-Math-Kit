@@ -20,13 +20,14 @@ const { module } = require ('advanced-math-kit');
 ```
 
 ### BasicMath
-Performs baisc Math operations of `add()`, `subtract()`, `divide()`, `multipy()`. Detailed usage of `BasicMath` can be found [here](./docs/BasicMath.md)
+The [BasicMath module](./docs/BasicMath.md) provides `add()`, `subtract()`, `divide()`, `multiply()` and `power()`.
 
 ```javascript
 const { BasicMath } = require ('advanced-math-kit');
 
 const summation = BasicMath.add(123, 345, 567); // Output: 1035
-const product = BasicMath.add(3, 7, -12); // Output: 252
+const product = BasicMath.multiply(3, 7, -12); // Output: -252
+const cube = BasicMath.power(2, 3); // Output: 8
 ```
 
 ## Contribution
